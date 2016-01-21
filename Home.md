@@ -16,7 +16,7 @@ First, make sure the folder structure is in place (images/js/css).
 Now add this to the head of your document:
 
 ```html
-<link rel="stylesheet" type="text/css" href="css/gritter.css" />
+<link rel="stylesheet" type="text/css" href="css/jquery.gritter.css" />
 <script type="text/javascript" src="http://www.google.com/jsapi"></script>
 <script type="text/javascript">google.load('jquery', '1.5');</script>
 <script type="text/javascript" src="js/jquery.gritter.js"></script>
